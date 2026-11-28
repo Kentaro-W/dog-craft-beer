@@ -4,3 +4,21 @@
 
 /* Full-width photo with the copy placed in the upper-left, away from the dog and the can. */
 .photo-hero{position:relative;isolation:isolate;background:var(--cream);min-height:clamp(510px,56.25vw,850px);display:flex;align-items:flex-start;overflow:hidden;color:var(--ink)}.photo-hero-image{position:absolute;inset:0;z-index:-2}.photo-hero-image img{object-fit:cover;object-position:center center}.photo-hero:after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(100deg,rgba(245,240,230,.93) 0%,rgba(245,240,230,.74) 28%,rgba(245,240,230,.28) 48%,transparent 64%);pointer-events:none}.photo-hero-inner{width:min(1440px,calc(100% - 100px));margin-left:clamp(24px,3vw,56px);padding-top:clamp(28px,4vw,72px);padding-bottom:45px}.photo-hero-copy{max-width:530px}.photo-hero .eyebrow{color:#92513d;font-size:12px;letter-spacing:.18em}.photo-hero h1{font-size:clamp(32px,3.9vw,62px);margin:18px 0;line-height:1.4;color:var(--ink)}.photo-hero p{font-size:clamp(13px,1.1vw,17px);margin:0;line-height:1.85}.photo-hero .cta{background:#9b4c32;color:#fff;border-radius:999px;padding:13px 30px;transition:background .2s;min-width:170px;justify-content:space-between}.photo-hero .cta:hover{background:#783b27}@media(max-width:700px){.photo-hero{min-height:0;display:flex;flex-direction:column;background:var(--cream)}.photo-hero-image{position:relative;inset:auto;z-index:auto;width:100%;aspect-ratio:4/3}.photo-hero-image img{object-position:60% center}.photo-hero:after{display:none}.photo-hero-inner{width:calc(100% - 40px);margin-left:20px;padding:28px 0 38px}.photo-hero h1{font-size:clamp(29px,7vw,42px);text-shadow:none;margin:12px 0}.photo-hero .eyebrow{color:#92513d;font-size:10px}.photo-hero p{font-size:14px}.photo-hero .cta{margin-top:18px}}
+
+/* Brand story — a quiet editorial rhythm. */
+.story{padding:clamp(72px,9vw,136px) 0;background:#e4d4bf}
+.story-intro{max-width:820px;text-align:center}
+.story-intro h2,.brand-story-heading h1{font-size:clamp(32px,4.5vw,60px);line-height:1.5;letter-spacing:.045em;margin:22px 0 32px}
+.story-intro p{font-size:clamp(14px,1.25vw,17px);line-height:2.2;margin:24px 0}
+.story-signature,.story-intro .story-signature,.brand-story-closing .story-signature{font-family:Georgia,serif;font-size:clamp(32px,5vw,64px);line-height:1.14;letter-spacing:-.035em;font-weight:400;color:#92513d;margin:42px 0 20px}
+.story-link{display:inline-flex;align-items:center;gap:26px;border-bottom:1px solid currentColor;padding:8px 0;font-size:14px}
+.story-link:hover{color:#92513d}
+.brand-story-heading{text-align:center;padding-top:clamp(70px,10vw,144px);padding-bottom:28px}
+.brand-story-body{max-width:780px;text-align:center;padding:0 0 clamp(64px,8vw,112px)}
+.brand-story-body p{font-size:clamp(15px,1.4vw,18px);line-height:2.25;letter-spacing:.025em;margin:32px 0;overflow-wrap:anywhere}
+.brand-story-body .brand-story-emphasis{font-family:Georgia,"Yu Mincho",serif;font-size:clamp(19px,2.2vw,28px);line-height:1.9;color:#92513d;margin:56px 0}
+.brand-story-closing{text-align:center;background:#e4d4bf;padding:clamp(64px,8vw,110px) 0}
+.brand-story-closing .story-signature{margin:0 0 16px}
+.brand-story-closing h2{font-size:clamp(23px,3vw,38px);margin-top:38px}
+.brand-story-closing .cta{border-radius:999px;background:#9b4c32}
+@media(max-width:700px){.story-desktop-break{display:none}.story-intro h2,.brand-story-heading h1{letter-spacing:0}.brand-story-body p{margin:26px 0}.brand-story-body .brand-story-emphasis{margin:40px 0}.brand-story-body{max-width:540px}}
