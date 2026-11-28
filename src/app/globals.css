@@ -22,3 +22,8 @@
 .brand-story-closing h2{font-size:clamp(23px,3vw,38px);margin-top:38px}
 .brand-story-closing .cta{border-radius:999px;background:#9b4c32}
 @media(max-width:700px){.story-desktop-break{display:none}.story-intro h2,.brand-story-heading h1{letter-spacing:0}.brand-story-body p{margin:26px 0}.brand-story-body .brand-story-emphasis{margin:40px 0}.brand-story-body{max-width:540px}}
+
+/* Home brand story photo: full content width above the copy. */
+.story-photo{margin:0 0 56px}
+.story-photo-img{width:100%;height:auto;display:block}
+.story-intro{margin-left:auto;margin-right:auto}
