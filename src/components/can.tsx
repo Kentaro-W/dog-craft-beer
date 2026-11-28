@@ -1,0 +1,4 @@
+import type { Product } from '@/data/products';
+export function Can({product}:{product:Product}) {
+ return <div className="can-stage" aria-label={product.breed+'の仮パッケージ'} role="img"><div className="can" style={{borderTopColor:product.color,borderBottomColor:product.color}}><span className="can-small">GOOD DAYS WITH DOGS</span><svg viewBox="0 0 120 110" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M35 42 Q15 12 17 48 Q18 72 32 66 M85 42 Q105 12 103 48 Q102 72 88 66 M35 34 Q60 15 85 34 L92 65 Q88 91 60 94 Q32 91 28 65 Z"/><circle cx="46" cy="53" r="3" fill="currentColor"/><circle cx="74" cy="53" r="3" fill="currentColor"/><path d="M54 66 Q60 61 66 66 L60 72 Z M60 72 Q52 81 46 75 M60 72 Q68 81 74 75"/></svg><strong>KUNKUN<br/>BREWING</strong><span>{product.name} / {product.style}</span><small>330 ml · CONCEPT</small></div></div>
+}
