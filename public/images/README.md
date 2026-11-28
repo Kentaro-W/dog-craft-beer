@@ -1,2 +1,2 @@
 # Hero asset
-Place the approved Noah photo at `public/images/noah-hero.webp` (1672 × 941 recommended). The home page will use it automatically on the next build. Until then the original concept hero is displayed.
+The first-view hero uses `public/images/fv.png` (1672 × 941 recommended). The home page displays it automatically on the next build. If the file is removed, the original concept hero is displayed.
